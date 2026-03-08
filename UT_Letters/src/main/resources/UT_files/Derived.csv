@@ -1,0 +1,52 @@
+219,3A_MAILCODE,CHASE
+220,3A_DOC_ID,D1001
+221,3A_LAYOUT_ID,L02
+222,3A_TEMPLATE_ID,T88
+223,3A_CREATE_DATE,2026-02-16
+224,3A_CHANNEL,EMAIL
+225,3A_VERSION,1
+226,3A_SOURCE,SYS
+1,3A_Salary,75000
+2,3A_Bonus_Amount,15000
+3,5A_Interview_Score,8.5
+4,6A_Joining_Location,New York
+5,7A_Last_Working_Day,2024-12-31
+6,7A_Employee_ID,EMP1023
+7,8A_Experience_Period,5 Years
+8,8A_Exit_Reason,Career Growth
+9,9A_Key_Strengths,"Leadership, Communication, Problem Solving"
+10,9A_Project_Count,12
+11,2A_Salary,65000
+12,2A_Bonus_Amount,10000
+101,2A_MAILCODE,CHASE
+102,2A_DOC_ID,D1001
+103,2A_LAYOUT_ID,L02
+104,2A_TEMPLATE_ID,T88
+105,2A_CREATE_DATE,2026-02-16
+106,2A_CHANNEL,EMAIL
+107,2A_VERSION,1
+108,2A_SOURCE,SYS
+109,2A_customer_name,Ravi Kumar
+110,2A_amount,12000
+111,2A_due_date,null
+112,3A_Joining_Date,2024-01-15
+113,4A_CTC,650000
+114,5A_Interview_Result,PASS
+115,6A_Probation_End_Date,2024-07-15
+116,7A_Notice_Period,60 Days
+117,8A_Relevant_Experience,3 Years
+118,9A_Overall_Rating,4.5
+119,3A_Salary_Band,Senior
+120,3A_Tax_Category,Standard
+121,4A_Net_Pay,585000
+122,4A_Bonus_Type,Performance
+123,5A_Interview_Feedback,Strong Technical Skills
+124,5A_Interview_Round_Count,3
+125,6A_Onboarding_Status,Completed
+126,6A_Training_Required,No
+127,7A_Exit_Type,Voluntary
+128,7A_Final_Settlement_Amount,125000
+129,8A_Experience_Level,Senior
+130,8A_Certification_Count,2
+131,9A_Selection_Status,Selected
+132,9A_Strength_Category,Leadership

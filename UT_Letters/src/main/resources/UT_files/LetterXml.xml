@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<letters>
+    <letter>
+        <letterId>1</letterId>
+        <letterName>Offer Letter</letterName>
+        <date>2024-01-10</date>
+        <status>true</status>
+    </letter>
+
+    <letter>
+        <letterId>2</letterId>
+        <letterName>Appointment Letter</letterName>
+        <date>2024-02-15</date>
+        <status>true</status>
+    </letter>
+
+    <letter>
+        <letterId>3</letterId>
+        <letterName>Resignation Letter</letterName>
+        <date>2024-03-05</date>
+        <status>false</status>
+    </letter>
+
+    <letter>
+        <letterId>4</letterId>
+        <letterName>Experience Letter</letterName>
+        <date>2024-04-20</date>
+        <status>true</status>
+    </letter>
+
+    <letter>
+        <letterId>5</letterId>
+        <letterName>Recommendation Letter</letterName>
+        <date>2024-05-01</date>
+        <status>false</status>
+    </letter>
+</letters>

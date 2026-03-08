@@ -1,0 +1,61 @@
+215,1,3A_Employee_Name,John Doe
+216,1,3A_Employee_ID,NA
+217,1,3A_Department,NA
+218,1,3A_Designation,NA
+219,1,3A_mailcode,CHASE
+220,1,3A_doc_id,D1001
+221,1,3A_layout_id,L02
+222,1,3A_template_id,T88
+223,1,3A_create_date,2026-02-16
+224,1,3A_channel,EMAIL
+225,1,3A_version,1
+226,1,3A_source,SYS
+227,1,3A_account_no,9988123
+228,1,3A_branch,Madrid
+229,1,3A_score,87
+230,1,3A_flag,false
+231,1,3A_comment,NA
+232,2,4A_Candidate_Name,John Doe
+233,2,4A_Candidate_ID,NA
+234,2,4A_Offer_Date,2026-02-16
+235,2,4A_mailcode,CHASE
+236,2,4A_doc_id,D1001
+237,2,4A_layout_id,L02
+238,2,4A_template_id,T88
+239,2,4A_create_date,2026-02-16
+240,2,4A_channel,EMAIL
+241,2,4A_version,1
+242,2,4A_source,SYS
+243,2,4A_account_no,9988123
+244,2,4A_branch,Madrid
+245,2,4A_score,87
+246,2,4A_flag,false
+247,2,4A_comment,NA
+248,3,5A_Candidate_Name,Alice Smith
+249,3,5A_Email,NA
+250,3,5A_Phone_Number,NA
+251,3,5A_mailcode,CHASE
+252,3,5A_doc_id,D1001
+253,3,5A_layout_id,L02
+254,3,5A_template_id,T88
+255,3,5A_create_date,2026-02-16
+256,3,5A_channel,EMAIL
+257,3,5A_version,1
+258,3,5A_source,SYS
+259,3,5A_account_no,9988123
+260,3,5A_branch,Madrid
+261,3,5A_score,87
+262,3,5A_flag,false
+263,3,5A_comment,NA
+264,4,6A_Start_Date,2024-01-15
+265,4,6A_Work_Location,New York
+266,4,6A_Reporting_Manager,NA
+267,5,7A_Employee_Name,Robert Brown
+268,5,7A_Employee_ID,NA
+269,5,7A_Resignation_Date,2026-02-16
+270,6,8A_Employee_Name,Emily Davis
+271,6,8A_Employee_ID,NA
+272,6,8A_Total_Experience,0
+273,7,9A_Candidate_Name,Michael Johnson
+274,7,9A_Skills,NA
+275,7,9A_Years_of_Experience,0
